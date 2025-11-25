@@ -1,0 +1,51 @@
+#admin-wrapper {
+  min-height: 100vh;
+}
+
+#sidebar {
+  width: 240px;
+  transition: width 0.2s ease-in-out;
+}
+
+#sidebar.sidebar-collapsed {
+  width: 70px;
+}
+
+#sidebar .list-group-item {
+  border-radius: 0;
+  padding: 0.75rem 1rem;
+}
+
+#sidebar .list-group-item .bi {
+  font-size: 1.1rem;
+}
+
+#sidebar .active-link {
+  background: #0d6efd !important;
+  color: #fff !important;
+}
+
+#main-content {
+  background-color: #f8fafc;
+}
+
+.icon-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  background-color: #0d6efd;
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
